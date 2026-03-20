@@ -92,8 +92,8 @@ body {
     border-radius: 8px;
 }
 .complaint-image {
-    width: 150px;
-    height: 125px;
+    width: 120px;
+    height: auto;
     border-radius: 5px;
     display: block;
     margin: 10px 0;
