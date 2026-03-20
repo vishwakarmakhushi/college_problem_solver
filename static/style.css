@@ -1,0 +1,106 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f4f7fc;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #f9f9f9;
+}
+
+.form-container, .dashboard-container, .complaint-detail {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 8px 12px rgba(0,0,0,0.1);
+    width: 80%;
+    max-width: 900px;
+}
+
+.title, .sub-title {
+    text-align: center;
+    font-size: 2rem;
+    color: #3b7dd8;
+}
+
+.input-field, .file-input, .radio-group, .submit-btn, .comment-input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.submit-btn, .vote-btn, .view-details-btn, .submit-comment-btn {
+    background-color: #3b7dd8;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover, .vote-btn:hover, .view-details-btn:hover, .submit-comment-btn:hover {
+    background-color: #3568b5;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.card-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.card-actions a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.comment-text {
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.comment-input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+.complaint-image {
+    width: 150px;
+    height: 125px;
+    border-radius: 5px;
+    display: block;
+    margin: 10px 0;
+}
+
+.radio-group {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}

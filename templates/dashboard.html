@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BugMyCampus Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard-container">
+            <h1 class="dashboard-title">BugMyCampus Dashboard</h1>
+
+            <div class="complaint-cards">
+                {% for c in complaints %}
+                    <div class="card">
+                        <h3>{{ c['title'] }}</h3>
+                        <p>{{ c['description'] }}</p>
+                        <p><b>Category:</b> {{ c['category'] }}</p>
+                        {% if c['image'] %}
+                            <img src="/static/uploads/{{ c['image'] }}" class="complaint-image">
+                        {% endif %}
+                        <p>Votes: {{ c['votes'] }}</p>
+                        <div class="card-actions">
+                            <a href="/vote/{{ loop.index0 }}" class="vote-btn">👍 Vote</a>
+                            <a href="/complaint/{{ loop.index0 }}" class="view-details-btn">View Details</a>
+                        </div>
+                    </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</body>
+</html>

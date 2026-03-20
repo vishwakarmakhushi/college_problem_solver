@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Details - BugMyCampus</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="complaint-detail">
+            <h2>{{ complaint['title'] }}</h2>
+            <p>{{ complaint['description'] }}</p>
+
+            {% if complaint['image'] %}
+                <img src="/static/uploads/{{ complaint['image'] }}" class="complaint-image">
+            {% endif %}
+
+            <h3>Comments</h3>
+            <div class="comments-section">
+                {% for comment in comments %}
+                    <p class="comment-text">{{ comment }}</p>
+                {% endfor %}
+            </div>
+
+            <form method="POST">
+                <input type="text" name="comment" placeholder="Add your comment..." required class="comment-input">
+                <button type="submit" class="submit-comment-btn">Post Comment</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

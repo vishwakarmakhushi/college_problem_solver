@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BugMyCampus - Report Issue</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <h1 class="title">🐞 BugMyCampus</h1>
+            <p class="sub-title">Report Campus Problems Anonymously</p>
+
+            <form method="POST" enctype="multipart/form-data">
+                <input type="text" name="title" placeholder="Enter the title of your issue" required class="input-field">
+                <textarea name="description" placeholder="Describe the issue in detail" required class="input-field"></textarea>
+                
+                <select name="category" class="input-field">
+                     <option value="" disabled selected>Select Issue</option>
+                    <option>Mess</option>
+                    <option>Faculty</option>
+                    <option>Fees</option>
+                    <option>WiFi</option>
+                </select>
+                
+                <label class="file-label">
+                    Upload an image (optional)
+                    <input type="file" name="image" class="file-input">
+                    <span class="file-custom">Choose File</span>
+                </label>
+
+                <div class="radio-group">
+                    <input type="radio" id="noImage" name="image_option" value="none" checked> No image
+                    <input type="radio" id="withImage" name="image_option" value="with"> Upload Image
+                </div>
+
+                <button type="submit" class="submit-btn">Submit Complaint</button>
+            </form>
+
+            <a href="/dashboard" class="dashboard-link">Go to Dashboard</a>
+        </div>
+    </div>
+</body>
+</html>
